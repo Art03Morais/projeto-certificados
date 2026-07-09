@@ -1,0 +1,32 @@
+{
+    "id_certificado": "CERT-000015",
+    "universidade": "Universidade de Brasília",
+    "curso": "Soberba",
+    "aluno": "Guilherme",
+    "wallet_aluno": "addr_test1qr2vuy6hwhqy5ak9ppsjjvm7ymka5da7cuc4m0vfq987fvqm5fjh6v035xtkd8qyf3ngk3y68emg9sdmx3fcc5w3dy9qzwvgqg",
+    "carga_horaria": "60 horas",
+    "data_emissao": "2026-07-08",
+    "status": "ENTREGUE",
+    "hash_pdf": "23d929901f9736371ca62c882ccd28332155eafe4e79beb82aae5587f0739333",
+    "ipfs_cid": "QmUUPQLYFhVJB41bLAPp7uctnUfPDJe16F75nnugHZPsdN",
+    "imagem_cid": "QmUe7zYvM4hYbhaYHpNLJg98trm5cdYbQLupS1UShtndoX",
+    "nft": {
+        "policy_id": "16206da9427c539a4b6364fbaa0828dd6202b600cb42d126d58c7ed7",
+        "asset_name": "CERT-000015",
+        "unit": "16206da9427c539a4b6364fbaa0828dd6202b600cb42d126d58c7ed7434552542d303030303135",
+        "tx_hash": "25e0c8b250179ac80f549e148e51009e28f377c4daef31b626c7c67c63e30d6a",
+        "transfer_tx": "3f893aec00c5a05150b6bb44766d340c962b51ac9105a59d1cb23bff0d22c282"
+    },
+    "coordenador": {
+        "nome": "Coordenador do Curso",
+        "wallet": "addr_test1qqaewd6nadrstvmrmu022fyj72sytudnkugzpgyge82f35m93gw5hlwjgjx37gaj6a5253kpt5a89zunqzs45uwhg50qmgrunz",
+        "assinado": true,
+        "txHash": "3b4464f95545941ccc6fe875849cdb1325418f42ddf0edfb3a4303835555dd08"
+    },
+    "reitor": {
+        "nome": "Reitor da Universidade",
+        "wallet": "addr_test1qqd4f59zqa6nrz5953y8gsuqxzyt26j6un7lpreqpsqwkv8rlp564utfx3kulw7p7rnxtm2x6z39t3uz69lgwfs0jepsfevyne",
+        "assinado": true,
+        "txHash": "bcf15e8cacfc024514b617faea923e08b2ded63aac4ebd41b77d7777d382708c"
+    }
+}

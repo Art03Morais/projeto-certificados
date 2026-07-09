@@ -1,0 +1,452 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>CertChain</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <h1>CertChain</h1>
+
+        <span>
+            Sistema de Certificados Digitais Baseado em Blockchain
+        </span>
+
+    </div>
+
+</header>
+
+<!-- LOGIN -->
+
+<section id="loginScreen" class="screen active">
+
+    <div class="loginCard">
+
+        <h2>Bem-vindo</h2>
+
+        <p>
+
+            Escolha o perfil para acessar o sistema.
+
+        </p>
+
+        <div class="perfil">
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="perfil"
+                    value="coordenador"
+                    checked
+                >
+
+                Coordenador
+
+            </label>
+
+            <label>
+
+                <input
+                    type="radio"
+                    name="perfil"
+                    value="reitor"
+                >
+
+                Reitor
+
+            </label>
+
+        </div>
+
+        <button id="btnEntrar">
+
+            Entrar
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- DASHBOARD -->
+
+<section id="dashboard" class="hidden">
+
+    <aside class="sidebar">
+
+        <h2>
+
+            Painel
+
+        </h2>
+
+        <ul>
+
+            <li id="menuInicio" class="ativo">
+
+                Início
+
+            </li>
+
+            <li id="menuBlockchain">
+
+                Blockchain
+
+            </li>
+
+            <li id="menuLogs">
+
+                Logs
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <main>
+
+        <div class="topo">
+
+            <h2 id="tituloPerfil">
+
+                Coordenador
+
+            </h2>
+
+            <button id="btnSair">
+
+                Sair
+
+            </button>
+
+        </div>
+
+        <!-- STATUS -->
+
+        <div class="statusCard">
+
+            <h3>
+
+                Etapas
+
+            </h3>
+
+            <div class="timeline">
+
+                <div id="stepCriado" class="step">
+
+                    Criado
+
+                </div>
+
+                <div id="stepCoord" class="step">
+
+                    Coordenador
+
+                </div>
+
+                <div id="stepReitor" class="step">
+
+                    Reitor
+
+                </div>
+
+                <div id="stepNFT" class="step">
+
+                    NFT
+
+                </div>
+
+                <div id="stepEntrega" class="step">
+
+                    Entregue
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- DADOS -->
+
+        <div class="card">
+
+            <h3>
+
+                Dados do Certificado
+
+            </h3>
+
+            <div class="grid">
+
+                <div>
+
+                    <label>
+
+                        Nome do aluno
+
+                    </label>
+
+                    <input
+                        id="aluno"
+                        type="text"
+                    >
+
+                </div>
+
+                <div>
+
+                    <label>
+
+                        Curso
+
+                    </label>
+
+                    <input
+                        id="curso"
+                        type="text"
+                    >
+
+                </div>
+
+                <div>
+
+                    <label>
+
+                        Carga Horária
+
+                    </label>
+
+                    <input
+                        id="carga"
+                        type="text"
+                    >
+
+                </div>
+
+                <div>
+
+                    <label>
+
+                        Data
+
+                    </label>
+
+                    <input
+                        id="data"
+                        type="date"
+                    >
+
+                </div>
+
+            </div>
+
+            <label>
+
+                Carteira do aluno
+
+            </label>
+
+            <textarea
+                id="walletAluno"
+            ></textarea>
+
+        </div>
+
+        <!-- BOTÕES -->
+
+        <div class="acoes">
+
+            <button id="btnCriar">
+
+                Criar Certificado
+
+            </button>
+
+            <button id="btnCoord">
+
+                Assinar Coordenador
+
+            </button>
+
+            <button id="btnReitor">
+
+                Assinar Reitor
+
+            </button>
+
+            <button id="btnMint">
+
+                Publicar NFT
+
+            </button>
+
+            <button id="btnTransferir">
+
+                Transferir NFT
+
+            </button>
+
+        </div>
+
+        <!-- BLOCKCHAIN -->
+
+        <div class="card">
+
+            <h3>
+
+                Informações Blockchain
+
+            </h3>
+
+            <label>
+
+                Status
+
+            </label>
+
+            <input
+                id="status"
+                readonly
+            >
+
+            <label>
+
+                CID IPFS
+
+            </label>
+
+            <textarea
+                id="cid"
+                readonly
+            ></textarea>
+
+            <label>
+
+                Policy ID
+
+            </label>
+
+            <textarea
+                id="policy"
+                readonly
+            ></textarea>
+
+            <label>
+
+                Unit
+
+            </label>
+
+            <textarea
+                id="unit"
+                readonly
+            ></textarea>
+
+            <label>
+
+                Mint TX
+
+            </label>
+
+            <textarea
+                id="mintTx"
+                readonly
+            ></textarea>
+
+            <label>
+
+                Transfer TX
+
+            </label>
+
+            <textarea
+                id="transferTx"
+                readonly
+            ></textarea>
+
+        </div>
+
+        <!-- LOG -->
+
+        <div class="card">
+
+            <h3>
+
+                Log do Sistema
+
+            </h3>
+
+            <pre id="log">
+
+Sistema iniciado.
+
+            </pre>
+
+        </div>
+
+    </main>
+
+</section>
+
+<!-- MODAL SENHA -->
+
+<div id="modalSenha" class="hidden">
+
+    <div class="loginCard">
+
+        <h2 id="tituloSenha">
+            Confirmar Assinatura
+        </h2>
+
+        <input
+            id="campoSenha"
+            type="password"
+            placeholder="Digite a senha"
+        >
+
+        <div style="margin-top:20px">
+
+            <button id="btnConfirmarSenha">
+                Confirmar
+            </button>
+
+            <button id="btnCancelarSenha">
+                Cancelar
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+const API = "http://localhost:3000/api";
+</script>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
+```
